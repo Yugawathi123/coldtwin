@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "coldtwin")(type "KiCad")(uri "${KIPRJMOD}/coldtwin.kicad_sym")(options "")(descr "ColdTwin wiring symbols"))
+)

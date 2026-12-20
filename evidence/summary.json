@@ -1,0 +1,248 @@
+{
+ "example": {
+  "trip": "Power cut",
+  "probe": false,
+  "seed": 90000,
+  "coreLeftMin": 219.5,
+  "twinMin": 182,
+  "airMin": [
+   133.91666666666666,
+   152.66666666666666,
+   167.66666666666666
+  ],
+  "causeDelayMin": 2,
+  "falseSensorMin": 0
+ },
+ "loadedOutOfRange": 58,
+ "coldTwin": {
+  "falseAlarms": 0,
+  "safeTrips": 222,
+  "missed": 0,
+  "excursions": 40,
+  "medianLeadMin": 48.75
+ },
+ "airAlarm": {
+  "0 min": {
+   "falseAlarms": 222,
+   "safeTrips": 222,
+   "missed": 0,
+   "excursions": 40,
+   "medianLeadMin": 92.16666666666666
+  },
+  "15 min": {
+   "falseAlarms": 40,
+   "safeTrips": 222,
+   "missed": 0,
+   "excursions": 40,
+   "medianLeadMin": 74.08333333333331
+  },
+  "30 min": {
+   "falseAlarms": 40,
+   "safeTrips": 222,
+   "missed": 0,
+   "excursions": 40,
+   "medianLeadMin": 59.083333333333314
+  }
+ },
+ "trips": [
+  {
+   "trip": "Normal trip",
+   "runs": 40,
+   "coreLeft": 6,
+   "twinAlerts": 2,
+   "airAlarms": [
+    40,
+    0,
+    0
+   ],
+   "causeFound": 0,
+   "causeMinMedianMax": [
+    null,
+    null,
+    null
+   ],
+   "leadMin": []
+  },
+  {
+   "trip": "Door left open at a stop",
+   "runs": 40,
+   "coreLeft": 0,
+   "twinAlerts": 0,
+   "airAlarms": [
+    40,
+    40,
+    40
+   ],
+   "causeFound": 40,
+   "causeMinMedianMax": [
+    0,
+    0,
+    1
+   ],
+   "leadMin": []
+  },
+  {
+   "trip": "Compressor slowly failing",
+   "runs": 40,
+   "coreLeft": 6,
+   "twinAlerts": 2,
+   "airAlarms": [
+    40,
+    0,
+    0
+   ],
+   "causeFound": 36,
+   "causeMinMedianMax": [
+    63,
+    84,
+    93
+   ],
+   "leadMin": []
+  },
+  {
+   "trip": "Heatwave plus traffic jam",
+   "runs": 40,
+   "coreLeft": 0,
+   "twinAlerts": 0,
+   "airAlarms": [
+    40,
+    0,
+    0
+   ],
+   "causeFound": 36,
+   "causeMinMedianMax": [
+    0,
+    0,
+    0
+   ],
+   "leadMin": []
+  },
+  {
+   "trip": "Air probe drifting",
+   "runs": 40,
+   "coreLeft": 0,
+   "twinAlerts": 0,
+   "airAlarms": [
+    40,
+    0,
+    0
+   ],
+   "causeFound": 40,
+   "causeMinMedianMax": [
+    0,
+    57,
+    80
+   ],
+   "leadMin": []
+  },
+  {
+   "trip": "Power cut",
+   "runs": 40,
+   "coreLeft": 40,
+   "twinAlerts": 40,
+   "airAlarms": [
+    40,
+    40,
+    40
+   ],
+   "causeFound": 40,
+   "causeMinMedianMax": [
+    1,
+    2,
+    4
+   ],
+   "leadMin": [
+    33,
+    37,
+    38,
+    40,
+    41,
+    42,
+    43,
+    45,
+    45,
+    45,
+    46,
+    47,
+    47,
+    47,
+    47,
+    47,
+    48,
+    48,
+    48,
+    49,
+    49,
+    49,
+    53,
+    53,
+    53,
+    53,
+    53,
+    54,
+    54,
+    55,
+    57,
+    58,
+    58,
+    58,
+    58,
+    62,
+    63,
+    65,
+    67,
+    74
+   ]
+  },
+  {
+   "trip": "Mixed load freeze risk",
+   "runs": 40,
+   "coreLeft": 40,
+   "twinAlerts": 40,
+   "airAlarms": [
+    40,
+    4,
+    0
+   ],
+   "causeFound": 0,
+   "causeMinMedianMax": [
+    null,
+    null,
+    null
+   ],
+   "leadMin": []
+  },
+  {
+   "trip": "Worn door seals",
+   "runs": 40,
+   "coreLeft": 6,
+   "twinAlerts": 2,
+   "airAlarms": [
+    40,
+    0,
+    0
+   ],
+   "causeFound": 40,
+   "causeMinMedianMax": [
+    20,
+    20,
+    185
+   ],
+   "leadMin": []
+  }
+ ],
+ "falseSensor": [
+  {
+   "probe": true,
+   "runs": 140,
+   "affected": 17,
+   "sensorSets": 5
+  },
+  {
+   "probe": false,
+   "runs": 140,
+   "affected": 17,
+   "sensorSets": 4
+  }
+ ]
+}

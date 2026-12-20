@@ -1,0 +1,20 @@
+{
+  "_note": "Synthetic demo scenarios. Routes and cold stores are mock data.",
+  "coldStoresMock": [
+    { "id": "cs1", "name": "Cold store A", "lat": 12.52, "lon": 78.21, "extraMin": 25 },
+    { "id": "cs2", "name": "Cold store B", "lat": 12.83, "lon": 79.70, "extraMin": 40 }
+  ],
+  "routes": {
+    "chennai-bengaluru": { "points": [[13.0827, 80.2707], [12.9165, 79.1325], [12.5186, 78.2137], [12.9716, 77.5946]], "durationMin": 360, "stops": [{ "atMin": 150, "durationMin": 15 }, { "atMin": 270, "durationMin": 10 }] }
+  },
+  "scenarios": [
+    { "id": "normal", "name": "Normal trip", "route": "chennai-bengaluru", "cargo": [{ "product": "banana", "massKg": 4000 }], "ambient": [[0, 30], [180, 36], [360, 32]], "faults": [], "coreProbe": true },
+    { "id": "door", "name": "Door left open at a stop", "route": "chennai-bengaluru", "cargo": [{ "product": "milk", "massKg": 3000 }], "ambient": [[0, 32], [360, 34]], "faults": [{ "type": "door", "atMin": 150, "durationMin": 25 }], "coreProbe": true },
+    { "id": "compressor", "name": "Compressor slowly failing", "route": "chennai-bengaluru", "cargo": [{ "product": "tomato", "massKg": 4000 }], "ambient": [[0, 32], [360, 36]], "faults": [{ "type": "wear", "atMin": 60, "rampToValue": 0.8, "rampMin": 240 }], "coreProbe": true },
+    { "id": "heatwave", "name": "Heatwave plus traffic jam", "route": "chennai-bengaluru", "cargo": [{ "product": "mango", "massKg": 4000 }], "ambient": [[0, 34], [120, 44], [300, 44], [360, 38]], "faults": [{ "type": "stop", "atMin": 140, "durationMin": 90 }], "coreProbe": false },
+    { "id": "sensor", "name": "Air probe drifting", "route": "chennai-bengaluru", "cargo": [{ "product": "milk", "massKg": 3000 }], "ambient": [[0, 30], [360, 34]], "faults": [{ "type": "sensor", "probe": "airProbe", "mode": "drift", "atMin": 90, "rateCPerH": -0.8 }], "coreProbe": true },
+    { "id": "power", "name": "Power cut", "route": "chennai-bengaluru", "cargo": [{ "product": "vaccine", "massKg": 800 }], "ambient": [[0, 33], [360, 35]], "faults": [{ "type": "power", "atMin": 120, "durationMin": 120 }], "coreProbe": true },
+    { "id": "freeze", "name": "Mixed load freeze risk", "route": "chennai-bengaluru", "cargo": [{ "product": "vaccine", "massKg": 300 }, { "product": "milk", "massKg": 2000 }], "ambient": [[0, 22], [360, 20]], "setpointOverrideC": 0.5, "faults": [], "coreProbe": true },
+    { "id": "insulation", "name": "Worn door seals", "route": "chennai-bengaluru", "cargo": [{ "product": "banana", "massKg": 4000 }], "ambient": [[0, 34], [360, 38]], "faults": [{ "type": "insulation", "atMin": 0, "value": 0.6 }], "coreProbe": true }
+  ]
+}

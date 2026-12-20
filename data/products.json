@@ -1,0 +1,10 @@
+{
+  "_note": "Temperatures of banana, tomato, mango and vaccine were checked against the cited source. Shelf life, Q10 and respiration are engineering estimates.",
+  "products": [
+    { "id": "banana", "name": "Banana (green)", "setpointC": 13.5, "minC": 13.0, "maxC": 15.0, "tRefC": 13.5, "q10": 2.5, "shelfLifeRefDays": 21, "chillLimitC": 13.0, "chillPenaltyPerC": 0.5, "respirationWPerKg": 0.05, "source": "Temperature: USDA Handbook 66, p. 225–226. Rest: engineering estimate", "confidence": "medium" },
+    { "id": "tomato", "name": "Tomato (mature green)", "setpointC": 13.5, "minC": 13.0, "maxC": 15.0, "tRefC": 13.5, "q10": 2.5, "shelfLifeRefDays": 14, "chillLimitC": 13.0, "chillPenaltyPerC": 0.4, "respirationWPerKg": 0.03, "source": "Temperature: USDA Handbook 66, p. 583. Rest: engineering estimate", "confidence": "medium" },
+    { "id": "mango", "name": "Mango", "setpointC": 13.0, "minC": 12.0, "maxC": 15.0, "tRefC": 13.0, "q10": 2.5, "shelfLifeRefDays": 21, "chillLimitC": 12.0, "chillPenaltyPerC": 0.5, "respirationWPerKg": 0.04, "source": "Temperature: USDA Handbook 66, p. 408. Rest: engineering estimate", "confidence": "medium" },
+    { "id": "milk", "name": "Pasteurised milk", "setpointC": 4.0, "minC": 1.0, "maxC": 7.0, "tRefC": 4.0, "q10": 3.0, "shelfLifeRefDays": 10, "freezeLimitC": -0.5, "freezeToleranceMin": 30, "respirationWPerKg": 0, "source": "Engineering estimate – verify", "confidence": "low" },
+    { "id": "vaccine", "name": "Vaccine (2–8 °C, freeze-sensitive)", "setpointC": 5.0, "minC": 2.0, "maxC": 8.0, "tRefC": 5.0, "q10": 2.0, "shelfLifeRefDays": 365, "freezeLimitC": 0.0, "freezeToleranceMin": 0, "respirationWPerKg": 0, "source": "2–8 °C: CDC best practices, Table 7-1. Rest: engineering estimate", "confidence": "medium" }
+  ]
+}

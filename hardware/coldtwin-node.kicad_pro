@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "filename": "coldtwin-node.kicad_pro",
+    "version": 1
+  },
+  "sheets": [
+    [
+      "3a3a0147-32b3-55a5-a640-412a4a4b6055",
+      "Root"
+    ]
+  ],
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "text_variables": {}
+}

@@ -1,0 +1,284 @@
+{
+  "_note": "Starting engineering estimates for a ~7 m reefer truck body. Tune against rig or pilot data.",
+  "airNode": {
+    "CaJPerK": 200000
+  },
+  "cargo": {
+    "massKg": 4000,
+    "cpJPerKgK": 3600
+  },
+  "uaWall0WPerK": 45,
+  "uaDoorWPerK": 600,
+  "hAWPerK": 250,
+  "solarGainW": 400,
+  "refrigeration": {
+    "qCoolNomW": 4500,
+    "thermostatBandC": 0.5,
+    "designAmbientC": 40,
+    "iNomA": 8,
+    "surgeFactor": 4,
+    "currentOnThresholdA": 1,
+    "derateAboveC": 30,
+    "deratePerC": 0.01
+  },
+  "sensors": {
+    "airProbe": {
+      "noiseSigmaC": 0.1,
+      "resolutionC": 0.0625,
+      "rC2": 0.04
+    },
+    "coreProbe": {
+      "noiseSigmaC": 0.1,
+      "resolutionC": 0.0625,
+      "rC2": 0.04
+    },
+    "ambientProbe": {
+      "noiseSigmaC": 0.2,
+      "resolutionC": 0.1
+    }
+  },
+  "estimator": {
+    "qAirC2PerS": 0.05,
+    "qCoreC2PerS": 0.000001,
+    "initSigmaC": 0.55,
+    "probeBiasSigmaC": 0.15
+  },
+  "thresholds": {
+    "insulationIndexDegraded": 1.3,
+    "coolingEfficiencyLow": 0.7,
+    "dutyHigh": 0.9,
+    "alertProbability": 0.7,
+    "cusumH": 8
+  },
+  "parameterInfo": [
+    {"path": "airNode.CaJPerK", "label": "Air and fittings heat capacity", "unit": "J/K", "source": "Engineering estimate – verify", "confidence": "low"},
+    {"path": "cargo.cpJPerKgK", "label": "Cargo specific heat", "unit": "J/(kg·K)", "source": "Engineering estimate – verify", "confidence": "low"},
+    {"path": "uaWall0WPerK", "label": "Insulation heat loss (UA), new body", "unit": "W/K", "source": "Engineering estimate – verify", "confidence": "low"},
+    {"path": "uaDoorWPerK", "label": "Extra heat loss with the door open", "unit": "W/K", "source": "Engineering estimate – verify", "confidence": "low"},
+    {"path": "hAWPerK", "label": "Air-to-cargo heat transfer", "unit": "W/K", "source": "Engineering estimate – verify", "confidence": "low"},
+    {"path": "solarGainW", "label": "Peak solar gain", "unit": "W", "source": "Engineering estimate – verify", "confidence": "low"},
+    {"path": "refrigeration.qCoolNomW", "label": "Cooling capacity", "unit": "W", "source": "Engineering estimate – verify", "confidence": "low"},
+    {"path": "refrigeration.thermostatBandC", "label": "Thermostat band, ±", "unit": "°C", "source": "Engineering estimate – verify", "confidence": "low"},
+    {"path": "refrigeration.designAmbientC", "label": "Design ambient temperature", "unit": "°C", "source": "Engineering estimate – verify", "confidence": "low"},
+    {"path": "refrigeration.derateAboveC", "label": "Capacity falls above", "unit": "°C", "source": "Engineering estimate – verify", "confidence": "low"},
+    {"path": "refrigeration.deratePerC", "label": "Capacity lost per °C above that", "unit": "fraction", "source": "Engineering estimate – verify", "confidence": "low"},
+    {"path": "refrigeration.iNomA", "label": "Compressor running current", "unit": "A", "source": "Engineering estimate – verify", "confidence": "low"},
+    {"path": "refrigeration.surgeFactor", "label": "Start-up current, multiple of running", "unit": "×", "source": "Engineering estimate – verify", "confidence": "low"},
+    {"path": "refrigeration.currentOnThresholdA", "label": "Compressor counts as on above", "unit": "A", "source": "Engineering estimate – verify", "confidence": "low"},
+    {"path": "sensors.airProbe.noiseSigmaC", "label": "Air probe noise, σ", "unit": "°C", "source": "Engineering estimate – verify", "confidence": "low"},
+    {"path": "sensors.coreProbe.noiseSigmaC", "label": "Core probe noise, σ", "unit": "°C", "source": "Engineering estimate – verify", "confidence": "low"},
+    {"path": "sensors.ambientProbe.noiseSigmaC", "label": "Ambient probe noise, σ", "unit": "°C", "source": "Engineering estimate – verify", "confidence": "low"},
+    {"path": "estimator.probeBiasSigmaC", "label": "Probe bias allowed for, σ", "unit": "°C", "source": "Engineering estimate – verify", "confidence": "low"}
+  ],
+  "webhookRepeatMin": 15,
+  "tickSeconds": 5,
+  "passportIntervalMin": 15,
+  "utcOffsetHours": 5.5,
+  "sim": {
+    "startEpochS": 1797553800,
+    "dtS": 1,
+    "seed": 42,
+    "rhPct": 82,
+    "burstEveryS": 60,
+    "burstSamples": 1024,
+    "sampleHz": 1000,
+    "mainsHz": 50,
+    "currentNoiseA": 0.1,
+    "h3Base": 0.03,
+    "h3Wear": 8,
+    "h5Base": 0.02,
+    "h5Wear": 5,
+    "iRiseWear": 0.25,
+    "qCoolWearLoss": 0.6,
+    "surgeS": 0.5,
+    "stopDoorOpenMin": 3,
+    "doorEndHaFactor": 1.5,
+    "doorEndUaDoorFraction": 0.1,
+    "sunriseHour": 6,
+    "sunsetHour": 18,
+    "spikeProbability": 0.02,
+    "spikeC": 10,
+    "defaultDriftCPerH": 0.5,
+    "defaultBiasC": 1.5
+  },
+  "fleet": [
+    {
+      "truckId": "TN-01-RF-0001",
+      "scenario": "normal"
+    },
+    {
+      "truckId": "TN-01-RF-0002",
+      "scenario": "compressor"
+    },
+    {
+      "truckId": "TN-01-RF-0003",
+      "scenario": "power"
+    }
+  ],
+  "injections": [
+    {
+      "label": "Door open 5 min",
+      "fault": {
+        "type": "door",
+        "atMin": 0,
+        "durationMin": 5
+      }
+    },
+    {
+      "label": "Compressor wear +0.3",
+      "fault": {
+        "type": "wear",
+        "atMin": 0,
+        "value": 0.3
+      }
+    },
+    {
+      "label": "Power cut 10 min",
+      "fault": {
+        "type": "power",
+        "atMin": 0,
+        "durationMin": 10
+      }
+    },
+    {
+      "label": "Insulation +50%",
+      "fault": {
+        "type": "insulation",
+        "atMin": 0,
+        "value": 0.5
+      }
+    },
+    {
+      "label": "Heatwave +8 °C",
+      "fault": {
+        "type": "heatwave",
+        "atMin": 0,
+        "durationMin": 120,
+        "value": 8
+      }
+    },
+    {
+      "label": "Air probe stuck",
+      "fault": {
+        "type": "sensor",
+        "atMin": 0,
+        "probe": "airProbe",
+        "mode": "stuck"
+      }
+    },
+    {
+      "label": "Air probe drift",
+      "fault": {
+        "type": "sensor",
+        "atMin": 0,
+        "probe": "airProbe",
+        "mode": "drift",
+        "rateCPerH": -0.8
+      }
+    },
+    {
+      "label": "Core probe dropout",
+      "fault": {
+        "type": "sensor",
+        "atMin": 0,
+        "probe": "coreProbe",
+        "mode": "dropout"
+      }
+    }
+  ],
+  "calibration": {
+    "windowS": 60,
+    "forgetting": 0.97,
+    "residualSigmaW": 500,
+    "priorSigmaUaWPerK": 10,
+    "priorSigmaQCoolW": 500,
+    "uaBounds": [
+      0.5,
+      3
+    ],
+    "qCoolBounds": [
+      0.2,
+      1.2
+    ],
+    "minWindows": 20,
+    "fittedSigmaRatio": 0.75
+  },
+  "sensorHealth": {
+    "spikeZ": 6,
+    "spikeFaultyCount": 3,
+    "spikeMemoryS": 600,
+    "stuckSamples": 20,
+    "stuckPredictedChangeC": 0.5,
+    "cusumSlack": 0.5,
+    "driftMinS": 1200,
+    "dropoutSamples": 3,
+    "switchSigmaC": 0.5,
+    "faultyRFactor": 100
+  },
+  "compressor": {
+    "thdBaseline": 0.0255,
+    "thdRange": 0.25,
+    "irmsTolerance": 1.02,
+    "irmsRange": 0.5,
+    "healthLow": 0.6,
+    "healthWatch": 0.85,
+    "dutyWindowS": 3600,
+    "surgeRatio": 1.5,
+    "binHalfWidth": 2
+  },
+  "forecast": {
+    "horizonMin": 60,
+    "stepS": 5,
+    "kAverageS": 3600
+  },
+  "rootCause": {
+    "doorRiseCPerMin": 0.5,
+    "powerOffMin": 2,
+    "softmaxT": 0.3,
+    "warmLoadDeltaC": 3,
+    "warmLoadWindowMin": 30,
+    "causeThreshold": 0.5
+  },
+  "whatIf": {
+    "horizonMin": 240,
+    "stepS": 15,
+    "precoolDeltaC": 1.5,
+    "costDaysPerMin": 0.002,
+    "detourSpeedKmh": 40,
+    "detourRoadFactor": 1.3,
+    "plannedDoorOpenMin": 3,
+    "assumedDoorOpenMin": 5
+  },
+  "pipeline": {
+    "slowEveryS": 60,
+    "maxStepS": 30,
+    "historyMax": 1440,
+    "healthSmoothing": 0.3
+  },
+  "stress": {
+    "_note": "Stress test with model mismatch: what the simulator and the twin's starting values are deliberately given wrong.",
+    "startErrorMin": 0.15,
+    "startErrorMax": 0.25,
+    "noiseSigmaC": 0.15,
+    "biasSigmaC": 0.15,
+    "loadSigmaC": 0.5,
+    "delaySamplesMax": 2,
+    "runsPerTrip": 20,
+    "reportSeed": 5000
+  },
+  "ui": {
+    "defaultSpeed": 60,
+    "speeds": [
+      1,
+      10,
+      60,
+      600
+    ],
+    "doorEndAirWeights": [
+      0.02,
+      0.08,
+      0.18,
+      0.35
+    ]
+  }
+}

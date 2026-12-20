@@ -1,0 +1,321 @@
+trip,coreProbe,seed,coreLeftRangeMin,coldTwinAlertMin,airAlarm0Min,airAlarm15Min,airAlarm30Min,causeDelayMin,falseSensorMin
+Normal trip,true,90000,,,151,,,,0
+Normal trip,true,90001,,,150.75,,,,290
+Normal trip,true,90002,,,150.91666666666666,,,,0
+Normal trip,true,90003,,,150.75,,,,0
+Normal trip,true,90004,,,151,,,,0
+Normal trip,true,90005,,,151.08333333333334,,,,0
+Normal trip,true,90006,,,151,,,,0
+Normal trip,true,90007,0,0,151.08333333333334,,,,0
+Normal trip,true,90008,,,151,,,,0
+Normal trip,true,90009,,,150.66666666666666,,,,274
+Normal trip,true,90010,,,151,,,,0
+Normal trip,true,90011,,,150.91666666666666,,,,0
+Normal trip,true,90012,,,150.83333333333334,,,,0
+Normal trip,true,90013,0,,151.16666666666666,,,,0
+Normal trip,true,90014,,,151.16666666666666,,,,0
+Normal trip,true,90015,,,151,,,,0
+Normal trip,true,90016,0,0,151,,,,0
+Normal trip,true,90017,,,150.75,,,,0
+Normal trip,true,90018,,,151,,,,0
+Normal trip,true,90019,,,151,,,,0
+Door left open at a stop,true,90000,,,151.25,166.25,181.25,0,0
+Door left open at a stop,true,90001,,,150.91666666666666,165.91666666666666,180.91666666666666,0,299
+Door left open at a stop,true,90002,,,151,166,181,0,0
+Door left open at a stop,true,90003,,,151.25,166.25,181.25,0,0
+Door left open at a stop,true,90004,,,151.25,166.25,181.25,0,0
+Door left open at a stop,true,90005,,,151.08333333333334,166.08333333333334,181.08333333333334,0,0
+Door left open at a stop,true,90006,,,151.25,166.25,181.25,0,0
+Door left open at a stop,true,90007,,,151.08333333333334,166.08333333333334,181.08333333333334,0,0
+Door left open at a stop,true,90008,,,151.16666666666666,166.16666666666666,181.16666666666666,0,0
+Door left open at a stop,true,90009,,,151.08333333333334,166.08333333333334,181.08333333333334,1,274
+Door left open at a stop,true,90010,,,151.08333333333334,166.08333333333334,181.08333333333334,0,0
+Door left open at a stop,true,90011,,,151.08333333333334,166.08333333333334,181.08333333333334,0,0
+Door left open at a stop,true,90012,,,151.08333333333334,166.08333333333334,181.08333333333334,0,0
+Door left open at a stop,true,90013,,,151.08333333333334,166.08333333333334,181.08333333333334,0,0
+Door left open at a stop,true,90014,,,151.25,166.25,181.25,0,0
+Door left open at a stop,true,90015,,,151.16666666666666,166.16666666666666,181.16666666666666,0,0
+Door left open at a stop,true,90016,,,151.08333333333334,166.08333333333334,181.08333333333334,0,0
+Door left open at a stop,true,90017,,,151,166,181,0,0
+Door left open at a stop,true,90018,,,151.08333333333334,166.08333333333334,181.08333333333334,0,0
+Door left open at a stop,true,90019,,,151.25,166.25,181.25,0,0
+Compressor slowly failing,true,90000,,,151,,,93,0
+Compressor slowly failing,true,90001,,,150.75,,,,297
+Compressor slowly failing,true,90002,,,150.83333333333334,,,93,0
+Compressor slowly failing,true,90003,,,151,,,88,0
+Compressor slowly failing,true,90004,,,151.16666666666666,,,93,0
+Compressor slowly failing,true,90005,,,151.08333333333334,,,86,0
+Compressor slowly failing,true,90006,,,151.08333333333334,,,82,0
+Compressor slowly failing,true,90007,0,0,151.16666666666666,,,81,0
+Compressor slowly failing,true,90008,,,151,,,84,0
+Compressor slowly failing,true,90009,,,151.08333333333334,,,,262
+Compressor slowly failing,true,90010,,,150.83333333333334,,,88,0
+Compressor slowly failing,true,90011,,,151,,,80,0
+Compressor slowly failing,true,90012,,,150.91666666666666,,,76,0
+Compressor slowly failing,true,90013,0,,150.83333333333334,,,93,0
+Compressor slowly failing,true,90014,,,150.91666666666666,,,75,0
+Compressor slowly failing,true,90015,,,151.08333333333334,,,80,0
+Compressor slowly failing,true,90016,0,0,151,,,89,0
+Compressor slowly failing,true,90017,,,150.91666666666666,,,76,0
+Compressor slowly failing,true,90018,,,151,,,93,0
+Compressor slowly failing,true,90019,,,151,,,73,0
+Heatwave plus traffic jam,true,90000,,,150.83333333333334,,,0,0
+Heatwave plus traffic jam,true,90001,,,150.66666666666666,,,,303
+Heatwave plus traffic jam,true,90002,,,150.58333333333334,,,0,0
+Heatwave plus traffic jam,true,90003,,,150.91666666666666,,,0,0
+Heatwave plus traffic jam,true,90004,,,150.91666666666666,,,0,0
+Heatwave plus traffic jam,true,90005,,,150.66666666666666,,,0,0
+Heatwave plus traffic jam,true,90006,,,150.83333333333334,,,0,0
+Heatwave plus traffic jam,true,90007,,,150.66666666666666,,,0,0
+Heatwave plus traffic jam,true,90008,,,150.83333333333334,,,0,0
+Heatwave plus traffic jam,true,90009,,,150.66666666666666,,,,290
+Heatwave plus traffic jam,true,90010,,,150.75,,,0,0
+Heatwave plus traffic jam,true,90011,,,150.75,,,0,0
+Heatwave plus traffic jam,true,90012,,,150.66666666666666,,,0,0
+Heatwave plus traffic jam,true,90013,,,150.66666666666666,,,0,0
+Heatwave plus traffic jam,true,90014,,,150.91666666666666,,,0,0
+Heatwave plus traffic jam,true,90015,,,150.83333333333334,,,0,0
+Heatwave plus traffic jam,true,90016,,,150.75,,,0,0
+Heatwave plus traffic jam,true,90017,,,150.58333333333334,,,0,0
+Heatwave plus traffic jam,true,90018,,,150.66666666666666,,,0,0
+Heatwave plus traffic jam,true,90019,,,150.75,,,0,0
+Air probe drifting,true,90000,,,151.5,,,48,0
+Air probe drifting,true,90001,,,151.33333333333334,,,0,0
+Air probe drifting,true,90002,,,151.33333333333334,,,55,0
+Air probe drifting,true,90003,,,151.66666666666666,,,56,0
+Air probe drifting,true,90004,,,151.5,,,35,0
+Air probe drifting,true,90005,,,151.41666666666666,,,74,0
+Air probe drifting,true,90006,,,151.58333333333334,,,57,0
+Air probe drifting,true,90007,,,151.58333333333334,,,57,0
+Air probe drifting,true,90008,,,151.5,,,59,0
+Air probe drifting,true,90009,,,151.41666666666666,,,0,0
+Air probe drifting,true,90010,,,151.41666666666666,,,58,0
+Air probe drifting,true,90011,,,151.41666666666666,,,56,0
+Air probe drifting,true,90012,,,151.33333333333334,,,74,0
+Air probe drifting,true,90013,,,151.41666666666666,,,80,0
+Air probe drifting,true,90014,,,151.5,,,46,0
+Air probe drifting,true,90015,,,151.41666666666666,,,41,0
+Air probe drifting,true,90016,,,151.58333333333334,,,71,0
+Air probe drifting,true,90017,,,151.33333333333334,,,71,0
+Air probe drifting,true,90018,,,151.33333333333334,,,78,0
+Air probe drifting,true,90019,,,151.41666666666666,,,77,0
+Power cut,true,90000,219.5,175,133.66666666666666,151.91666666666666,166.91666666666666,2,0
+Power cut,true,90001,203.58333333333334,151,130.5,147.25,162.25,1,185
+Power cut,true,90002,227,178,134.75,153.66666666666666,168.66666666666666,2,0
+Power cut,true,90003,233.91666666666666,186,135.5,154.25,169.25,2,0
+Power cut,true,90004,218.91666666666666,152,135.91666666666666,153.08333333333334,168.08333333333334,4,0
+Power cut,true,90005,233.58333333333334,186,135,154.33333333333334,169.33333333333334,2,0
+Power cut,true,90006,230.75,176,134.75,153.5,168.5,3,0
+Power cut,true,90007,243.33333333333334,198,136.25,158.58333333333334,173.58333333333334,2,0
+Power cut,true,90008,226.33333333333334,183,135.08333333333334,155,170,4,0
+Power cut,true,90009,216.16666666666666,174,132.08333333333334,150.08333333333334,165.08333333333334,2,124
+Power cut,true,90010,225.75,173,133.33333333333334,151.91666666666666,166.91666666666666,4,0
+Power cut,true,90011,228.5,184,134.66666666666666,152.66666666666666,167.66666666666666,2,0
+Power cut,true,90012,226.41666666666666,172,134.33333333333334,151.5,166.5,4,0
+Power cut,true,90013,236.75,188,134.66666666666666,152.58333333333334,167.58333333333334,2,106
+Power cut,true,90014,225.66666666666666,179,136.33333333333334,153.83333333333334,168.83333333333334,4,0
+Power cut,true,90015,228.41666666666666,181,137.08333333333334,154.33333333333334,169.33333333333334,2,0
+Power cut,true,90016,240.75,193,135.41666666666666,154.25,169.25,2,0
+Power cut,true,90017,228.66666666666666,176,134.16666666666666,151.41666666666666,166.41666666666666,1,0
+Power cut,true,90018,226.91666666666666,187,132.91666666666666,151.66666666666666,166.66666666666666,3,118
+Power cut,true,90019,214.83333333333334,169,133.5,149.75,164.75,2,0
+Mixed load freeze risk,true,90000,0,0,0,,,,0
+Mixed load freeze risk,true,90001,0,0,0.16666666666666666,,,,301
+Mixed load freeze risk,true,90002,0,0,0,,,,0
+Mixed load freeze risk,true,90003,0,0,0,,,,0
+Mixed load freeze risk,true,90004,0,0,0,33.25,,,0
+Mixed load freeze risk,true,90005,0,0,0,,,,0
+Mixed load freeze risk,true,90006,0,0,0,,,,0
+Mixed load freeze risk,true,90007,0,0,0,,,,0
+Mixed load freeze risk,true,90008,0,0,0,,,,0
+Mixed load freeze risk,true,90009,0,0,0.25,,,,279
+Mixed load freeze risk,true,90010,0,0,0,,,,0
+Mixed load freeze risk,true,90011,0,0,0,,,,0
+Mixed load freeze risk,true,90012,0,0,0,,,,0
+Mixed load freeze risk,true,90013,0,0,0,,,,0
+Mixed load freeze risk,true,90014,0,0,0,,,,0
+Mixed load freeze risk,true,90015,0,0,0,131.75,,,0
+Mixed load freeze risk,true,90016,0,0,0,,,,0
+Mixed load freeze risk,true,90017,0,0,0,,,,0
+Mixed load freeze risk,true,90018,0,0,0,,,,23
+Mixed load freeze risk,true,90019,0,0,0.25,,,,109
+Worn door seals,true,90000,,,151,,,20,0
+Worn door seals,true,90001,,,150.58333333333334,,,20,299
+Worn door seals,true,90002,,,150.83333333333334,,,20,0
+Worn door seals,true,90003,,,150.91666666666666,,,20,0
+Worn door seals,true,90004,,,150.91666666666666,,,21,0
+Worn door seals,true,90005,,,150.83333333333334,,,20,0
+Worn door seals,true,90006,,,150.91666666666666,,,22,0
+Worn door seals,true,90007,0,0,150.83333333333334,,,20,0
+Worn door seals,true,90008,,,150.91666666666666,,,20,0
+Worn door seals,true,90009,,,150.75,,,21,249
+Worn door seals,true,90010,,,150.83333333333334,,,20,0
+Worn door seals,true,90011,,,150.83333333333334,,,20,0
+Worn door seals,true,90012,,,150.75,,,24,0
+Worn door seals,true,90013,0,,150.83333333333334,,,20,0
+Worn door seals,true,90014,,,150.91666666666666,,,35,0
+Worn door seals,true,90015,,,151,,,20,0
+Worn door seals,true,90016,0,0,150.91666666666666,,,20,0
+Worn door seals,true,90017,,,150.75,,,20,0
+Worn door seals,true,90018,,,150.66666666666666,,,25,0
+Worn door seals,true,90019,,,150.91666666666666,,,20,0
+Normal trip,false,90000,,,151.08333333333334,,,,0
+Normal trip,false,90001,,,150.75,,,,294
+Normal trip,false,90002,,,150.91666666666666,,,,0
+Normal trip,false,90003,,,150.91666666666666,,,,0
+Normal trip,false,90004,,,150.91666666666666,,,,0
+Normal trip,false,90005,,,151,,,,0
+Normal trip,false,90006,,,151.08333333333334,,,,0
+Normal trip,false,90007,0,,151.16666666666666,,,,0
+Normal trip,false,90008,,,151,,,,0
+Normal trip,false,90009,,,150.75,,,,282
+Normal trip,false,90010,,,151,,,,0
+Normal trip,false,90011,,,150.75,,,,0
+Normal trip,false,90012,,,150.75,,,,0
+Normal trip,false,90013,0,,151.08333333333334,,,,0
+Normal trip,false,90014,,,151.16666666666666,,,,0
+Normal trip,false,90015,,,151,,,,0
+Normal trip,false,90016,0,,151,,,,0
+Normal trip,false,90017,,,150.75,,,,0
+Normal trip,false,90018,,,151,,,,0
+Normal trip,false,90019,,,151,,,,0
+Door left open at a stop,false,90000,,,151.25,166.25,181.25,0,0
+Door left open at a stop,false,90001,,,150.91666666666666,165.91666666666666,180.91666666666666,0,288
+Door left open at a stop,false,90002,,,150.91666666666666,165.91666666666666,180.91666666666666,0,0
+Door left open at a stop,false,90003,,,151.16666666666666,166.16666666666666,181.16666666666666,0,0
+Door left open at a stop,false,90004,,,151.25,166.25,181.25,0,0
+Door left open at a stop,false,90005,,,151.08333333333334,166.08333333333334,181.08333333333334,0,0
+Door left open at a stop,false,90006,,,151.16666666666666,166.16666666666666,181.16666666666666,0,0
+Door left open at a stop,false,90007,,,151.08333333333334,166.08333333333334,181.08333333333334,0,0
+Door left open at a stop,false,90008,,,151.16666666666666,166.16666666666666,181.16666666666666,0,0
+Door left open at a stop,false,90009,,,151.08333333333334,166.08333333333334,181.08333333333334,1,279
+Door left open at a stop,false,90010,,,151.08333333333334,166.08333333333334,181.08333333333334,0,0
+Door left open at a stop,false,90011,,,151.08333333333334,166.08333333333334,181.08333333333334,0,0
+Door left open at a stop,false,90012,,,151.08333333333334,166.08333333333334,181.08333333333334,0,0
+Door left open at a stop,false,90013,,,150.91666666666666,165.91666666666666,180.91666666666666,0,0
+Door left open at a stop,false,90014,,,151.16666666666666,166.16666666666666,181.16666666666666,0,0
+Door left open at a stop,false,90015,,,151,166,181,0,0
+Door left open at a stop,false,90016,,,151.08333333333334,166.08333333333334,181.08333333333334,0,0
+Door left open at a stop,false,90017,,,151,166,181,0,0
+Door left open at a stop,false,90018,,,151.08333333333334,166.08333333333334,181.08333333333334,0,0
+Door left open at a stop,false,90019,,,151.16666666666666,166.16666666666666,181.16666666666666,0,0
+Compressor slowly failing,false,90000,,,151.08333333333334,,,93,0
+Compressor slowly failing,false,90001,,,150.66666666666666,,,,249
+Compressor slowly failing,false,90002,,,150.91666666666666,,,93,0
+Compressor slowly failing,false,90003,,,150.91666666666666,,,88,0
+Compressor slowly failing,false,90004,,,151.16666666666666,,,93,0
+Compressor slowly failing,false,90005,,,151,,,86,0
+Compressor slowly failing,false,90006,,,151,,,82,0
+Compressor slowly failing,false,90007,0,,150.91666666666666,,,81,0
+Compressor slowly failing,false,90008,,,151,,,84,0
+Compressor slowly failing,false,90009,,,151.08333333333334,,,,258
+Compressor slowly failing,false,90010,,,150.91666666666666,,,88,0
+Compressor slowly failing,false,90011,,,150.83333333333334,,,80,0
+Compressor slowly failing,false,90012,,,150.91666666666666,,,76,0
+Compressor slowly failing,false,90013,0,,150.75,,,93,0
+Compressor slowly failing,false,90014,,,151,,,75,0
+Compressor slowly failing,false,90015,,,151.08333333333334,,,80,0
+Compressor slowly failing,false,90016,0,,151.16666666666666,,,89,0
+Compressor slowly failing,false,90017,,,150.91666666666666,,,63,0
+Compressor slowly failing,false,90018,,,150.91666666666666,,,93,0
+Compressor slowly failing,false,90019,,,151,,,73,0
+Heatwave plus traffic jam,false,90000,,,150.75,,,0,0
+Heatwave plus traffic jam,false,90001,,,150.75,,,,279
+Heatwave plus traffic jam,false,90002,,,150.58333333333334,,,0,0
+Heatwave plus traffic jam,false,90003,,,150.83333333333334,,,0,0
+Heatwave plus traffic jam,false,90004,,,150.91666666666666,,,0,0
+Heatwave plus traffic jam,false,90005,,,150.75,,,0,0
+Heatwave plus traffic jam,false,90006,,,150.83333333333334,,,0,0
+Heatwave plus traffic jam,false,90007,,,150.66666666666666,,,0,0
+Heatwave plus traffic jam,false,90008,,,150.83333333333334,,,0,0
+Heatwave plus traffic jam,false,90009,,,150.58333333333334,,,,290
+Heatwave plus traffic jam,false,90010,,,150.75,,,0,0
+Heatwave plus traffic jam,false,90011,,,150.66666666666666,,,0,0
+Heatwave plus traffic jam,false,90012,,,150.75,,,0,0
+Heatwave plus traffic jam,false,90013,,,150.75,,,0,0
+Heatwave plus traffic jam,false,90014,,,150.91666666666666,,,0,0
+Heatwave plus traffic jam,false,90015,,,150.83333333333334,,,0,0
+Heatwave plus traffic jam,false,90016,,,150.75,,,0,0
+Heatwave plus traffic jam,false,90017,,,150.75,,,0,0
+Heatwave plus traffic jam,false,90018,,,150.58333333333334,,,0,0
+Heatwave plus traffic jam,false,90019,,,150.66666666666666,,,0,0
+Air probe drifting,false,90000,,,151.5,,,52,0
+Air probe drifting,false,90001,,,151.33333333333334,,,0,0
+Air probe drifting,false,90002,,,151.41666666666666,,,53,0
+Air probe drifting,false,90003,,,151.58333333333334,,,49,0
+Air probe drifting,false,90004,,,151.41666666666666,,,39,0
+Air probe drifting,false,90005,,,151.41666666666666,,,74,0
+Air probe drifting,false,90006,,,151.5,,,71,0
+Air probe drifting,false,90007,,,151.58333333333334,,,59,0
+Air probe drifting,false,90008,,,151.58333333333334,,,59,0
+Air probe drifting,false,90009,,,151.33333333333334,,,0,0
+Air probe drifting,false,90010,,,151.33333333333334,,,71,0
+Air probe drifting,false,90011,,,151.33333333333334,,,54,0
+Air probe drifting,false,90012,,,151.33333333333334,,,74,0
+Air probe drifting,false,90013,,,151.5,,,78,0
+Air probe drifting,false,90014,,,151.5,,,45,0
+Air probe drifting,false,90015,,,151.58333333333334,,,38,0
+Air probe drifting,false,90016,,,151.41666666666666,,,59,0
+Air probe drifting,false,90017,,,151.25,,,77,0
+Air probe drifting,false,90018,,,151.41666666666666,,,74,0
+Air probe drifting,false,90019,,,151.5,,,78,0
+Power cut,false,90000,219.5,182,133.91666666666666,152.66666666666666,167.66666666666666,2,0
+Power cut,false,90001,203.58333333333334,150,130.75,147.16666666666666,162.16666666666666,1,175
+Power cut,false,90002,227,180,135,152.16666666666666,167.16666666666666,2,0
+Power cut,false,90003,233.91666666666666,185,135.58333333333334,155.25,170.25,3,0
+Power cut,false,90004,218.91666666666666,186,134.41666666666666,154.16666666666666,169.16666666666666,3,0
+Power cut,false,90005,233.58333333333334,176,134.75,152.83333333333334,167.83333333333334,3,0
+Power cut,false,90006,230.75,178,134.33333333333334,152.75,167.75,2,0
+Power cut,false,90007,243.33333333333334,185,137.25,157.83333333333334,172.83333333333334,3,0
+Power cut,false,90008,226.33333333333334,179,135.75,155.33333333333334,170.33333333333334,4,0
+Power cut,false,90009,216.16666666666666,151,132.41666666666666,150,165,2,154
+Power cut,false,90010,225.75,173,134.41666666666666,153.08333333333334,168.08333333333334,4,0
+Power cut,false,90011,228.5,182,134.75,153.83333333333334,168.83333333333334,2,0
+Power cut,false,90012,226.41666666666666,152,134.66666666666666,153,168,3,0
+Power cut,false,90013,236.75,175,134.91666666666666,152.66666666666666,167.66666666666666,2,42
+Power cut,false,90014,225.66666666666666,185,135.58333333333334,154.08333333333334,169.08333333333334,4,0
+Power cut,false,90015,228.41666666666666,191,136.25,157.58333333333334,172.58333333333334,3,0
+Power cut,false,90016,240.75,183,135.75,156.08333333333334,171.08333333333334,2,0
+Power cut,false,90017,228.66666666666666,171,132.5,150.83333333333334,165.83333333333334,2,0
+Power cut,false,90018,226.91666666666666,170,133.66666666666666,151.33333333333334,166.33333333333334,2,118
+Power cut,false,90019,214.83333333333334,152,132.25,150.08333333333334,165.08333333333334,2,73
+Mixed load freeze risk,false,90000,0,0,0,,,,0
+Mixed load freeze risk,false,90001,0,0,0.8333333333333334,,,,294
+Mixed load freeze risk,false,90002,0,0,0,,,,0
+Mixed load freeze risk,false,90003,0,0,0,,,,0
+Mixed load freeze risk,false,90004,0,0,0,16.416666666666668,,,0
+Mixed load freeze risk,false,90005,0,0,0,,,,0
+Mixed load freeze risk,false,90006,0,0,0,,,,0
+Mixed load freeze risk,false,90007,0,0,0,,,,0
+Mixed load freeze risk,false,90008,0,0,0,,,,0
+Mixed load freeze risk,false,90009,0,0,0.25,,,,293
+Mixed load freeze risk,false,90010,0,0,0,,,,0
+Mixed load freeze risk,false,90011,0,0,0,,,,0
+Mixed load freeze risk,false,90012,0,0,0,,,,0
+Mixed load freeze risk,false,90013,0,0,0,,,,0
+Mixed load freeze risk,false,90014,0,0,0,,,,0
+Mixed load freeze risk,false,90015,0,0,0,78.16666666666667,,,0
+Mixed load freeze risk,false,90016,0,0,0,,,,0
+Mixed load freeze risk,false,90017,0,0,0,,,,0
+Mixed load freeze risk,false,90018,0,0,0,,,,126
+Mixed load freeze risk,false,90019,0,0,0.25,,,,50
+Worn door seals,false,90000,,,151,,,20,0
+Worn door seals,false,90001,,,150.66666666666666,,,20,308
+Worn door seals,false,90002,,,150.75,,,20,0
+Worn door seals,false,90003,,,150.91666666666666,,,36,0
+Worn door seals,false,90004,,,150.91666666666666,,,20,0
+Worn door seals,false,90005,,,150.75,,,20,0
+Worn door seals,false,90006,,,151,,,49,0
+Worn door seals,false,90007,0,,150.91666666666666,,,44,0
+Worn door seals,false,90008,,,150.91666666666666,,,20,0
+Worn door seals,false,90009,,,150.83333333333334,,,20,267
+Worn door seals,false,90010,,,150.83333333333334,,,20,0
+Worn door seals,false,90011,,,151,,,20,0
+Worn door seals,false,90012,,,150.75,,,20,0
+Worn door seals,false,90013,0,,150.91666666666666,,,185,0
+Worn door seals,false,90014,,,150.91666666666666,,,32,0
+Worn door seals,false,90015,,,151,,,20,0
+Worn door seals,false,90016,0,,150.91666666666666,,,20,0
+Worn door seals,false,90017,,,150.75,,,20,0
+Worn door seals,false,90018,,,150.83333333333334,,,21,0
+Worn door seals,false,90019,,,150.83333333333334,,,20,0

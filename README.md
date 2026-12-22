@@ -43,6 +43,7 @@ Open **Fleet setup**:
   - *Simulator:* choose a simulated trip (route, weather and faults).
   - *Live sensors:* enter the MQTT broker WebSocket URL (`ws://` or `wss://`). The twin reads `coldtwin/<truck ID>/telemetry` (format in `docs/DATA_SCHEMA.md`) and sends setpoint advice to `coldtwin/<truck ID>/cmd`. A core probe is used if the messages carry `tCoreC`.
 - **Add a cold store:** name, latitude and longitude. Live trucks are only offered stores entered here.
+- **Add compartments:** product details in respective compartment along with the safe temperature range.
 - **Alert webhook (optional):** posts JSON to your URL when an alert fires, while the dashboard is open.
 - **Add a product:** setpoint, safe range, shelf life, Q10, respiration heat and optional chilling and freezing limits.
 
